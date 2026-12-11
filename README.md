@@ -14,7 +14,7 @@ Myndighederne får flere og længere henvendelser skrevet med AI. Borgerrådgive
 
 1. Åbn [VEJLEDNING.md](VEJLEDNING.md) og kopiér hele teksten.
 2. Sæt den ind i din AI-assistent som det første i en ny samtale.
-3. Fortæl, hvad du skal skrive, og svar på assistentens spørgsmål.
+3. Fortæl, hvad du skal skrive, og svar på assistentens spørgsmål. Den begynder med fristen og et kort reality check: kan en klage eller en anmodning give dig det, du vil opnå, og er der en hurtigere vej?
 4. Læs udkastet, ret det, og send det selv.
 
 ## Hvad den ikke er
@@ -25,7 +25,7 @@ Vejledningen er ikke juridisk rådgivning. Klagevejledningen i myndighedens egen
 
 - [Folketingets Ombudsmand: Overblik #27](https://www.ombudsmanden.dk/find-viden/myndighedsguiden/specifikke-sagsomraader/27-behandling-af-omfattende-eller-uklare-henvendelser-udarbejdet-ved-brug-af-ai), behandling af omfattende eller uklare henvendelser udarbejdet ved brug af AI
 - [Justitsministeriet: notat af 26. november 2026](https://www.danva.dk/media/12270/justitsministeriets-notat-om-behandling-af-ai-genererede-aktindsigtsanmodninger.pdf) om behandling af AI-genererede aktindsigtsanmodninger
-- [Offentlighedsloven](https://www.retsinformation.dk/eli/lta/2020/145) (§§ 7, 9 og 36), [forvaltningsloven](https://www.retsinformation.dk/eli/lta/2014/433) (§§ 7, 9, 19 og 25) og [retssikkerhedsloven](https://www.retsinformation.dk/eli/lta/2025/354) (§§ 11 b og 67)
+- [Offentlighedsloven](https://www.retsinformation.dk/eli/lta/2020/145) (§§ 7, 9 og 36), [forvaltningsloven](https://www.retsinformation.dk/eli/lta/2014/433) (§§ 7, 9, 19 og 25) og [retssikkerhedsloven](https://www.retsinformation.dk/eli/lta/2026/680) (§§ 5, 11 b og 67), [miljøoplysningsloven](https://www.retsinformation.dk/eli/lta/2017/980) og [databeskyttelsesforordningen](https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32016R0679) (artikel 9, 15, 16 og 22)
 - Forbrugerrådet Tænk: ["Sådan bruger du AI til at skrive en klage"](https://taenk.dk/raadgivning/rettigheder/saadan-bruger-du-ai-til-skrive-en-klage) (2. september 2026)
 
 ## Bidrag
@@ -42,4 +42,4 @@ Lavet af Henrik Moltke, journalist, [moltke.website](https://moltke.website).
 
 ## In English
 
-Klag bedre ("Complain better") is an open guide written for AI assistants that help people in Denmark write to public authorities: freedom of information requests, appeals, benefit applications and replies to official letters. Paste it into your assistant before asking for help. It makes the assistant ask first, write short, avoid invented legal references, protect personal data and leave the sending to the human. Licensed CC BY 4.0. Contributions welcome.
+Klag bedre ("Complain better") is an open guide written for AI assistants that help people in Denmark write to public authorities: freedom of information requests, appeals, benefit applications and replies to official letters. Paste it into your assistant before asking for help. It makes the assistant start with the deadline and a short, honest reality check, ask before writing, write short, avoid invented legal references, protect personal data and leave the sending to the human. Licensed CC BY 4.0. Contributions welcome.

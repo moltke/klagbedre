@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "include": ["/", "/vejledning.txt", "/vejledning.md", "/llms.txt", "/aaben/*", "/fra-moltke", "/fra-moltke/*", "/statistik"],
+  "exclude": []
+}

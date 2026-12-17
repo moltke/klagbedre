@@ -33,6 +33,10 @@ Vejledningen er ikke juridisk rådgivning. Følg klagevejledningen i myndigheden
 
 Siden på klagbedre.dk ligger i [site/](site/) som ren HTML uden byggetrin. VEJLEDNING.md er originalen. Ret kun den, og kør `python3 scripts/sync-guide.py`, så bliver kopierne i siden, i site/vejledning.txt og .md og i skillen opdateret. Et tjek på GitHub fejler, hvis en kopi afviger.
 
+## Statistik
+
+Siden tæller besøg på serveren, ikke i din browser. [functions/_middleware.js](functions/_middleware.js) gemmer kun samlede tal pr. dag: hvilken side, hvilket land, hvilken hjemmeside folk kom fra, hvilken slags program der hentede siden, og hvilken AI-knap der blev trykket på. Der er ingen cookies og intet script, og IP-adresser bliver ikke gemt.
+
 ## Bidrag
 
 Forbedringer er velkomne. Opret et issue eller en pull request, især hvis du arbejder med sagsbehandling, klager eller forvaltningsret og kan se noget, der er forkert eller mangler. Vejledningen skal være kort. Foreslå gerne, hvad vi kan skære væk. Skriv aldrig personoplysninger eller detaljer fra en konkret sag i et issue. Du kan også bruge feedbackformularen på [klagbedre.dk](https://klagbedre.dk/#feedback).

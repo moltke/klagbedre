@@ -1,0 +1,7 @@
+# Reserve, hvis Functions ikke kører. Når functions/_middleware.js kører, har den forrang.
+/aaben/chatgpt https://chatgpt.com/ 302
+/aaben/claude https://claude.ai/new 302
+/aaben/copilot https://copilot.microsoft.com/ 302
+/aaben/vibe https://chat.mistral.ai/ 302
+/fra-moltke /  302
+/fra-moltke/* /:splat 302

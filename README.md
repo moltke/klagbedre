@@ -35,7 +35,7 @@ Siden på klagbedre.dk ligger i [site/](site/) som ren HTML uden byggetrin. VEJL
 
 ## Statistik
 
-Siden tæller besøg på serveren, ikke i din browser. [functions/_middleware.js](functions/_middleware.js) gemmer kun samlede tal pr. dag: hvilken side, hvilket land, hvilken hjemmeside folk kom fra, hvilken slags program der hentede siden, og hvilken AI-knap der blev trykket på. Der er ingen cookies og intet script, og IP-adresser bliver ikke gemt.
+Siden tæller besøg på serveren, ikke i din browser. [functions/_middleware.js](functions/_middleware.js) gemmer kun samlede tal pr. dag: hvilken side, hvilket land, hvilken hjemmeside folk kom fra, om det var en browser, en AI eller en robot, og hvilken AI-knap der blev trykket på. Der er ingen cookies og intet script, og IP-adresser bliver ikke gemt.
 
 ## Bidrag
 

@@ -47,6 +47,7 @@ h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margi
 .fb{display:grid;gap:12px}.fb label{display:grid;gap:6px;font-weight:600;font-size:15px}.fb textarea,.fb input[type=email]{font:inherit;font-weight:400;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}.fb .hp{display:none}
 .sub{font-size:clamp(20px,2vw,26px);font-weight:600;line-height:1.3;max-width:40ch;margin:0 0 14px;text-wrap:balance}
 .lede{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:60ch;margin:0}
+.lede.read{margin-top:14px;color:var(--ink)}
 h2{font-size:clamp(24px,2.6vw,32px);line-height:1.1;letter-spacing:-.015em;margin:0 0 14px;font-weight:700;text-wrap:balance}
 h3{font-size:19px;margin:0 0 6px;font-weight:700}
 .main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:start}
@@ -130,6 +131,7 @@ footer p{margin:0}
   <h1>Klag bedre</h1>
   <p class="sub">Brug AI til at skrive til det offentlige, når du vil klage, søge om hjælp, bede om aktindsigt eller svare på et brev.</p>
   <p class="lede">Klag bedre er en gratis vejledning, der hjælper din AI med at skrive en kortere, klarere og mere effektiv tekst, der indeholder færre fejl og opdigtede paragraffer. Du læser, retter og sender det selv.</p>
+  <p class="lede read"><b>Læs hele siden, før du går i gang</b>, også <a href="#privatliv">privatlivsrådene</a> længere nede.</p>
  </div>
 </section>
 
@@ -197,7 +199,7 @@ footer p{margin:0}
    <p><a href="https://openai.com/policies/eu-privacy-policy/" target="_blank" rel="noopener">ChatGPT</a>, <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Claude</a> og <a href="https://www.microsoft.com/da-dk/privacy/privacystatement" target="_blank" rel="noopener">Copilot</a> er amerikanske. Firmaerne bag oplyser, at dine data kan blive behandlet og gemt uden for EU, blandt andet i USA. Vibe er fransk, og firmaet bag <a href="https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data" target="_blank" rel="noopener">oplyser</a>, at dine data som udgangspunkt ligger i EU.</p>
    <p><b>Hold øje med ændringer og brug din sunde fornuft.</b> Rådene her er opdateret medio december 2026.</p>
    <p><b>Du har selv ansvaret.</b> Klag bedre er en vejledning, ikke en tjeneste, og har ikke adgang til dine samtaler. De foregår hos det firma, du vælger, og på dets vilkår. Rådene bygger på firmaernes egne oplysninger. De mindsker risikoen, men fjerner den ikke. Du bestemmer selv, hvad du deler, også når det handler om andre, fx dit barn eller en, du hjælper.</p>
-   <p><b>Det tæller siden.</b> Klag bedre tæller besøg på serveren: hvor mange der kommer, fra hvilket land og fra hvilken hjemmeside, og hvilken AI-knap de trykker på. Der er ingen cookies eller sporingsscripts, og Klag bedre gemmer ikke din IP-adresse. Siden kan ikke se, hvad du skriver til din AI.</p>
+   <p><b>Det tæller siden.</b> Klag bedre tæller besøg på serveren: hvor mange der kommer, fra hvilket land og fra hvilken hjemmeside, om det er en browser, en AI eller en robot, og hvilken AI-knap der bliver trykket på. Der er ingen cookies eller sporingsscripts, og Klag bedre gemmer ikke din IP-adresse. Siden kan ikke se, hvad du skriver til din AI.</p>
   </div>
   <div>
    <h2>Sådan mindsker du risikoen</h2>
@@ -226,9 +228,9 @@ footer p{margin:0}
    <div><h3>Spørge først</h3><p>Før den skriver, spørger den om det, der kan gøre en forskel i din sag. Hvad er fristen? Hvad skete der faktisk? Hvad kan du dokumentere? Hellere et spørgsmål for meget end et afgørende for lidt.</p></div>
    <div><h3>Tale dit sprog</h3><p>Den stiller spørgsmål og forklarer på dit sprog. Selve brevet skriver den på dansk.</p></div>
    <div><h3>Skrive kort</h3><p>En halv side til aktindsigt. Som udgangspunkt højst to sider til en klage eller en ansøgning. Resten kan ligge i bilag.</p></div>
-   <div><h3>Holde sig til fakta</h3><p>Den holder sig til det, du ved, og det, dine papirer viser. Den skriver ikke, at noget er sendt eller vedlagt, før du har bekræftet det, og den lader dig ikke indrømme mere, end der skete.</p></div>
+   <div><h3>Holde sig til fakta</h3><p>Den holder sig til det, du ved, og det, dine papirer viser. Den skriver ikke, at noget er sendt eller vedlagt, før du har bekræftet det, og den lader dig ikke indrømme mere, end der faktisk er sket.</p></div>
    <div><h3>Ikke vælge loven selv</h3><p>Den skriver som udgangspunkt uden paragraffer. Den bruger kun den lov, der står i myndighedens brev, eller de regler, vejledningen nævner. En paragraf, den ikke kan finde dér, kommer ikke med i brevet, heller ikke hvis du insisterer.</p></div>
-   <div><h3>Huske miljøoplysninger</h3><p>Ved aktindsigt overvejer den altid <a href="https://www.retsinformation.dk/eli/lta/2017/980" target="_blank" rel="noopener">miljøoplysningsloven</a>. Miljøoplysninger er et bredt begreb, loven gælder for flere end offentlighedsloven, og den har sine egne regler.</p></div>
+   <div><h3>Huske miljøoplysninger</h3><p>Ved aktindsigt tjekker den altid, om <a href="https://www.retsinformation.dk/eli/lta/2017/980" target="_blank" rel="noopener">miljøoplysningsloven</a> også kan bruges. Loven dækker bredt, fx energi, vand, støj og affald, og gælder også for visse selskaber, som offentlighedsloven ikke dækker.</p></div>
    <div><h3>Kun bruge de EU-regler, der passer</h3><p>Den må henvise til <a href="https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32016R0679" target="_blank" rel="noopener">databeskyttelsesforordningen</a> om indsigt, rettelse, følsomme oplysninger og automatiske afgørelser og til <a href="https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32003L0004" target="_blank" rel="noopener">direktivet om miljøoplysninger</a>, når det passer til sagen. Den må ikke finde på andre EU-regler.</p></div>
    <div><h3>Passe på dine oplysninger</h3><p>Den beder dig holde cpr-nummer og helbredsoplysninger ude af chatten. I udkastet viser [klammer], hvor du selv skriver dem ind.</p></div>
    <div><h3>Følge brevets rækkefølge</h3><p>Svarer du på et brev, svarer den på spørgsmålene i samme rækkefølge, som myndigheden stiller dem.</p></div>

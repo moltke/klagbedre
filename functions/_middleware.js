@@ -48,7 +48,9 @@ export async function onRequest(context) {
   if (url.pathname === "/fra-moltke" || url.pathname.startsWith("/fra-moltke/")) {
     const rest = url.pathname.slice("/fra-moltke".length) || "/";
     count(context, { kind: "gammelt-link", path: OLD_PATHS.has(rest) ? rest : "(andet)" });
-    return new Response(null, { status: 302, headers: { Location: url.origin + rest + url.search, "Cache-Control": "no-store" } });
+    // 301, så søgemaskiner flytter alt til klagbedre.dk. no-store, så browsere
+    // ikke husker springet, og gamle links stadig bliver talt.
+    return new Response(null, { status: 301, headers: { Location: url.origin + rest + url.search, "Cache-Control": "no-store" } });
   }
 
   if (url.pathname === "/statistik") return statistik(context);

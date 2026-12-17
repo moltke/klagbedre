@@ -3,5 +3,5 @@
 /aaben/claude https://claude.ai/new 302
 /aaben/copilot https://copilot.microsoft.com/ 302
 /aaben/vibe https://chat.mistral.ai/ 302
-/fra-moltke /  302
-/fra-moltke/* /:splat 302
+/fra-moltke / 301
+/fra-moltke/* /:splat 301

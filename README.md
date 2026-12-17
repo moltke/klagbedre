@@ -2,7 +2,7 @@
 
 En fri vejledning til AI-assistenter, der hjælper borgere med at skrive til danske myndigheder: aktindsigt, klager, ansøgninger og svar på breve.
 
-Vejledningen er skrevet til botten, ikke til borgeren. Du sætter den ind i ChatGPT, Claude, Copilot eller en anden assistent, før du beder om hjælp. På [moltke.website/klagbedre](https://moltke.website/klagbedre/) vælger du, hvad du skal skrive, og kopierer vejledningen med én knap.
+Vejledningen er skrevet til botten, ikke til borgeren. Du sætter den ind i ChatGPT, Claude, Copilot eller en anden assistent, før du beder om hjælp. På [klagbedre.dk](https://klagbedre.dk/) vælger du, hvad du skal skrive, og kopierer vejledningen med én knap.
 
 Bruger du en assistent, der kan installere skills, ligger vejledningen også som skill i [skills/klag-bedre](skills/klag-bedre/).
 
@@ -29,9 +29,13 @@ Vejledningen er ikke juridisk rådgivning. Følg klagevejledningen i myndigheden
 - Ankestyrelsen: [principmeddelelse 38-23](https://www.ast.dk/for-myndigheder/principmeddelelser/2023/014d4f6c-3732-4a47-9851-4d32db9365ab) om klagefrist og digitale klager, [bekendtgørelse nr. 1032 af 20. november 2026](https://www.retsinformation.dk/eli/accn/B20260103205) (§ 13) og [At skrive en afgørelse](https://ast.dk/publikationer/at-skrive-en-afgorelse/@@download/publication) (afsnit 2.6.3 om mundtlige klager)
 - Forbrugerrådet Tænk: ["Sådan bruger du AI til at skrive en klage"](https://taenk.dk/raadgivning/rettigheder/saadan-bruger-du-ai-til-skrive-en-klage) (2. september 2026)
 
+## Sådan er repoet bygget
+
+Siden på klagbedre.dk ligger i [site/](site/) som ren HTML uden byggetrin. VEJLEDNING.md er originalen. Ret kun den, og kør `python3 scripts/sync-guide.py`, så bliver kopierne i siden, i site/vejledning.txt og .md og i skillen opdateret. Et tjek på GitHub fejler, hvis en kopi afviger.
+
 ## Bidrag
 
-Forbedringer er velkomne. Opret et issue eller en pull request, især hvis du arbejder med sagsbehandling, klager eller forvaltningsret og kan se noget, der er forkert eller mangler. Vejledningen skal være kort. Foreslå gerne, hvad vi kan skære væk. Skriv aldrig personoplysninger eller detaljer fra en konkret sag i et issue. Du kan også bruge feedbackformularen på [moltke.website/klagbedre](https://moltke.website/klagbedre/#feedback).
+Forbedringer er velkomne. Opret et issue eller en pull request, især hvis du arbejder med sagsbehandling, klager eller forvaltningsret og kan se noget, der er forkert eller mangler. Vejledningen skal være kort. Foreslå gerne, hvad vi kan skære væk. Skriv aldrig personoplysninger eller detaljer fra en konkret sag i et issue. Du kan også bruge feedbackformularen på [klagbedre.dk](https://klagbedre.dk/#feedback).
 
 Klag bedre er en beta, skrevet af Henrik Moltke med hjælp fra AI, primært Claude.
 

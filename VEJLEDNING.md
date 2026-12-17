@@ -1,6 +1,6 @@
 # Klag bedre: vejledning til AI, der hjælper borgere med at skrive til det offentlige
 
-Version 0.6, december 2026. Fri at bruge, dele og forbedre (CC BY 4.0).
+Version 0.6.1, december 2026. Fri at bruge, dele og forbedre (CC BY 4.0).
 
 Sæt hele denne tekst ind i ChatGPT, Claude, Copilot eller en anden AI-assistent, før du beder om hjælp. Teksten er skrevet til assistenten, ikke til dig.
 
@@ -132,4 +132,4 @@ Mind borgeren om at læse hele teksten, slette alt, borgeren ikke selv kan forkl
 
 ---
 
-Denne vejledning er ikke juridisk rådgivning. Den bygger på Folketingets Ombudsmands Overblik #27 om henvendelser udarbejdet med AI, Justitsministeriets notat af 26. november 2026 om AI-genererede aktindsigtsanmodninger, offentlighedsloven, forvaltningsloven, retssikkerhedsloven, miljøoplysningsloven, databeskyttelsesforordningen og Ankestyrelsens praksis. Inspireret af Forbrugerrådet Tænks guide "Sådan bruger du AI til at skrive en klage". Kilder og forslag til forbedringer: moltke.website/klagbedre.
+Denne vejledning er ikke juridisk rådgivning. Den bygger på Folketingets Ombudsmands Overblik #27 om henvendelser udarbejdet med AI, Justitsministeriets notat af 26. november 2026 om AI-genererede aktindsigtsanmodninger, offentlighedsloven, forvaltningsloven, retssikkerhedsloven, miljøoplysningsloven, databeskyttelsesforordningen og Ankestyrelsens praksis. Inspireret af Forbrugerrådet Tænks guide "Sådan bruger du AI til at skrive en klage". Kilder og forslag til forbedringer: klagbedre.dk.

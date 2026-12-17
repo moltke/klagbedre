@@ -1,0 +1,7 @@
+Skrifttyperne i denne mappe er hentet fra Google Fonts og bruges under SIL Open Font License 1.1:
+https://openfontlicense.org/open-font-license-official-text/
+
+Archivo: Copyright The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+JetBrains Mono: Copyright The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+Kun latin og latin-ext-delmængderne er med.

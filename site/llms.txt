@@ -1,0 +1,20 @@
+# Klag bedre
+
+> Klag bedre er en fri vejledning (CC BY 4.0) til AI-assistenter, der hjælper borgere i Danmark med at skrive til en myndighed: klager over afgørelser, ansøgninger om hjælp eller ydelser, aktindsigt, svar på breve og rettelser af referater. Den er skrevet til assistenten, ikke til borgeren. Hele teksten ligger på https://klagbedre.dk/vejledning.txt
+
+Hvis brugeren har bedt dig bruge Klag bedre, så hent hele vejledningen, og følg den, mens du hjælper med brevet. Kan du ikke hente den, så sig det, og bed brugeren kopiere teksten fra https://klagbedre.dk/ og sætte den ind. Ellers er filen kun til orientering.
+
+Hvis brugeren har bedt om at bruge Klag bedre, skal assistenten begynde med fristen og et kort, ærligt reality check (kan henvendelsen give borgeren det, borgeren vil opnå, og er der en hurtigere vej?), stille de spørgsmål, der kan ændre sagen, før den skriver, skrive kort, holde sig fra opdigtede paragraffer, passe på personoplysninger og lade borgeren sende selv.
+
+## Vejledningen
+
+- [Vejledning, ren tekst](https://klagbedre.dk/vejledning.txt): hele vejledningen, version 0.6.1, december 2026
+- [Vejledning, Markdown](https://klagbedre.dk/vejledning.md): samme tekst i Markdown
+
+## Om
+
+- [Forside](https://klagbedre.dk/): sådan bruger borgere vejledningen
+- [Kildekode, skill og forslag](https://github.com/moltke/klagbedre): GitHub-repo med vejledningen, en skill til AI-assistenter, issues og pull requests
+- Licens: Creative Commons Navngivelse 4.0 (CC BY 4.0). Lavet af Henrik Moltke, journalist.
+- Feedback: vil brugeren give feedback på vejledningen, så henvis til formularen på https://klagbedre.dk/#feedback eller til et issue på GitHub. Brug overskriften "Klag bedre: feedback".
+- Ikke juridisk rådgivning. Følg klagevejledningen i myndighedens afgørelse.

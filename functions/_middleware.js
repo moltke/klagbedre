@@ -76,7 +76,7 @@ function count(context, hit) {
       hit.ai || "",
       refHost(request.headers.get("referer"), self),
       ((request.cf && request.cf.country) || "").slice(0, 2),
-      agentOf(request.headers.get("user-agent") || ""),
+      agentOf(request.headers.get("user-agent") || "", request.headers.get("accept-language")),
     ];
     context.waitUntil(write(env.STATS, values).catch(() => {}));
   } catch (e) {
@@ -115,7 +115,9 @@ function refHost(ref, self) {
   }
 }
 
-function agentOf(ua) {
+// Robotter, der udgiver sig for at være en browser, sender sjældent Accept-Language.
+// Rigtige browsere gør det altid, så uden den tæller besøget som Robot.
+function agentOf(ua, lang) {
   const rules = [
     [/ChatGPT-User/i, "ChatGPT"],
     [/OAI-SearchBot/i, "ChatGPT-søgning"],
@@ -128,10 +130,13 @@ function agentOf(ua) {
     [/MistralAI-User/i, "Mistral"],
     [/Googlebot|bingbot|DuckDuckBot|Applebot|YandexBot|Baiduspider|SeznamBot|Qwantbot|Ecosia/i, "Søgemaskine"],
     [/facebookexternalhit|LinkedInBot|Slackbot|Twitterbot|WhatsApp|TelegramBot|Discordbot|SkypeUriPreview|redditbot|Iframely|Embedly|Pinterest|Mastodon|Bluesky|Cardyb/i, "Linkforhåndsvisning"],
-    [/bot\b|bot\/|crawl|spider|slurp|curl|wget|python|httpx|go-http|java\/|okhttp|headless|axios|node-fetch|scrapy|feed|monitor|uptime|lighthouse|pagespeed/i, "Robot"],
+    [/bot\b|bot\/|crawl|spider|slurp|curl|wget|python|httpx|go-http|java\/|okhttp|headless|axios|node-fetch|scrapy|feed|monitor|uptime|lighthouse|pagespeed|scan|censys|expanse|zgrab|nuclei|nmap|measurement|research/i, "Robot"],
     [/Mozilla\/5\.0/, "Browser"],
   ];
-  for (const [re, label] of rules) if (re.test(ua)) return label;
+  for (const [re, label] of rules) {
+    if (!re.test(ua)) continue;
+    return label === "Browser" && !lang ? "Robot" : label;
+  }
   return "Andet";
 }
 

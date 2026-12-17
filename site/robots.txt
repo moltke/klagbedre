@@ -1,4 +1,6 @@
 User-agent: *
+Disallow: /aaben/
+Disallow: /statistik
 Allow: /
 
 Sitemap: https://klagbedre.dk/sitemap.xml
